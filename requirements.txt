@@ -1,0 +1,2 @@
+# Python 3.10+; core analysis uses the Python standard library.
+# Optional image fingerprinting: pip install '.[image]'

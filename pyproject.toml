@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "remote-fraud-apps"
+version = "1.0.0"
+description = "Offline static analysis and ecosystem measurement of real-time financial fraud Android apps"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+image = ["Pillow>=9.1"]
+
+[project.scripts]
+trace-analysis = "trace_analysis.cli:main"
+crossrepflow = "crossrepflow.endpoint:main"
+crossrepflow-baseline = "crossrepflow.endpoint_baseline:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

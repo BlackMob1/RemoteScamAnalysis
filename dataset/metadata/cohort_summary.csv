@@ -1,0 +1,18 @@
+cohort,category,scope,count
+fraud,Meeting,full,1003
+fraud,NFC,full,1119
+fraud,All,full,2122
+benign,Meeting,full,159
+benign,NFC,full,168
+benign,All,full,327
+benign,NFC,targeted_comparison,167
+benign,All,targeted_comparison,326
+fraud,All,decoded_manifest,1952
+fraud,All,analyzable_code,2111
+fraud,All,full_fine_grained_static_analysis,1847
+fraud,Meeting,RustDesk,469
+fraud,Meeting,RTC/conference,415
+fraud,Meeting,Other Meeting,119
+fraud,NFC,NFU,223
+fraud,NFC,NFCGate,477
+fraud,NFC,Other NFC,419
